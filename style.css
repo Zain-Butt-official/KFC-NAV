@@ -1,0 +1,42 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+.navbar {
+    display: flex;
+    gap: 5px;
+    align-items: center;
+    justify-content: center;
+}
+ul {
+    list-style: none;
+    display: flex;
+    gap: 5px;
+    padding: 10px;
+    background-color: transparent;
+
+}
+li  {    
+    padding: 10px;
+    background-color: #e0e0e0;
+    border-radius: 5px;
+    margin-left: 20px;
+
+  
+ 
+}
+li:hover {
+    background-color: #d0d0d0;
+}
+.logo {
+    padding: 10px;
+    margin-left: 20px;
+    margin-top: 20px;
+}
+li a {
+    text-decoration:none;
+}
+li.active {
+
+border: 5px solid red;
+}

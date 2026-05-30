@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KFC Deals & Offers</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <nav class="navbar">
+
+      <a href="index.html" class="logo">
+        <img src="logo.png" alt="KFC-Logo">
+      </a>
+
+      <ul class="nav-links">
+        <li class="active">
+          <a href="#">
+            <img src="delivery.png" alt="Delivery" height="20">
+            <span>Delivery</span>
+          </a>
+        </li>
+
+        <li class="active">
+          <a href="#">
+            <img src="pickup.png" alt="Pickup" height="20">
+            <span>Pickup</span>
+          </a>
+        </li>
+
+        <li class="active">
+          <a href="#">
+            <img src="merch.png" alt="MERCH" height="20">
+            <span>MERCH</span>
+          </a>
+        </li>
+      </ul>
+
+    </nav>
+  </header>
+<script>
+const tabs = document.querySelectorAll('.active')
+tabs.forEach(active => {
+  active.addEventListener('click',() => {
+    tabs.forEach(tab => tab.classList.remove('active'))
+    active.classList.add('active')
+  })
+})
+</script>
+</body>
+</html>
